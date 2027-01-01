@@ -15,7 +15,7 @@
     "fetch-data": "tsx scripts/fetch-data.ts"
   },
   "dependencies": {
-    "js-yaml": "^5.6.1",
+    "js-yaml": "^5.6.2",
     "next": "16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -35,9 +35,9 @@
     "eslint": "^10.17.0",
     "eslint-config-next": "16.5.3",
     "jsdom": "^31.3.0",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.77.0",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^5.1.2"
   }
 }
